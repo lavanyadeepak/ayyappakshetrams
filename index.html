@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayyappa Kshetrams · 6 Sacred Abodes · GHTN</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/styles/styles.css"/>
+<style>
+    :root {
+        --primary-color: #e67e22; /* Sacred Saffron */
+        --primary-light: #fab1a0;
+        --primary-dark: #d35400;
+    }
+    .featured-glyph { color: var(--primary-color); }
+    .btn-primary { background: var(--primary-color); border-color: var(--primary-color); }
+    .chip.active { background: var(--primary-color); }
+    .tracker-bar-fill { background: var(--primary-color); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="../../index.php?page=ghtn" class="nav-back">← GHTN</a>
+    <div class="nav-divider"></div>
+    <span class="nav-title">Ayyappa Kshetrams</span>
+  </div>
+  <div class="nav-right">
+    <a href="#temples" class="nav-link">Temples</a>
+    <a href="#regions" class="nav-link">Locations</a>
+    <a href="#verse" class="nav-link">Stotram</a>
+    <a href="#pilgrimage" class="nav-link">My Pilgrimage</a>
+    <a href="#pilgrimage" class="nav-cta">Start journey</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">Swami Saranam</div>
+  <h1 class="hero-title">6 <em>Sacred Abodes</em></h1>
+  <p class="hero-subtitle">The Arupadai Veedu of Lord Ayyappa</p>
+  <p class="hero-desc">From the infant at Kulathupuzha to the ascetic at Sabarimala, explore the five temples established by Parasurama and the sixth abode of the Lord.</p>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">6</div>
+      <div class="stat-lbl">Sacred Shrines</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">18</div>
+      <div class="stat-lbl">Holy Steps</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">41</div>
+      <div class="stat-lbl">Days Vratam</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">1</div>
+      <div class="stat-lbl">Eternal Truth</div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTERS -->
+<div class="filters-bar">
+  <span class="filter-lbl">Filter ·</span>
+  <div class="chip active" onclick="filterTemples('all', this)">All Shrines</div>
+  <div class="chip" onclick="filterTemples('kerala', this)">Kerala</div>
+  <div class="chip" onclick="filterTemples('tamilnadu', this)">Tamil Nadu</div>
+  <div class="chip" onclick="filterTemples('forest', this)">Forest Shrines</div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- FEATURED -->
+  <div class="featured" id="featured">
+    <div class="featured-visual">
+      <span class="featured-badge">Featured Sthalam</span>
+      <div class="featured-glyph">சு</div>
+      <div class="featured-mantram">Swamiye Saranam Ayyappa</div>
+    </div>
+    <div class="featured-info">
+      <div class="desam-id">Abode · 04 of 06</div>
+      <h2 class="featured-name">Sabarimala</h2>
+      <div class="featured-loc">
+        <svg width="12" height="14" viewBox="0 0 12 14" fill="none"><path d="M6 0C3.24 0 1 2.24 1 5c0 3.75 5 9 5 9s5-5.25 5-9c0-2.76-2.24-5-5-5zm0 6.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3z" fill="currentColor"/></svg>
+        Pathanamthitta, Kerala
+      </div>
+      <p class="featured-desc">The most famous of all Ayyappa shrines, where the Lord sits in a Vanaprastha (ascetic) pose. Situated atop a hill surrounded by 18 hills in the Periyar Tiger Reserve, it is the site of the miraculous Makara Vilakku.</p>
+      <div class="deity-box">
+        <div class="deity-item">
+          <div class="deity-lbl">Form of the Lord</div>
+          <div class="deity-name">Yogic / Vanaprastha</div>
+        </div>
+        <div class="deity-item">
+          <div class="deity-lbl">Guardian</div>
+          <div class="deity-name">Vavar Swamy</div>
+        </div>
+        <div class="deity-item">
+          <div class="deity-lbl">Significance</div>
+          <div class="deity-name">Pathinettam Padi (18 Steps)</div>
+        </div>
+        <div class="deity-item">
+          <div class="deity-lbl">District</div>
+          <div class="deity-name">Pathanamthitta</div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="openModal(3)">Explore temple →</button>
+        <button class="btn-secondary">Add to pilgrimage</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- REGIONS -->
+  <div id="regions">
+    <div class="sec-header">
+      <span class="sec-title">Life Stages of the Lord</span>
+      <span class="sec-count">The Evolution of Sastha</span>
+    </div>
+    <div class="regions-grid">
+      <div class="region-card" onclick="openModal(0)">
+        <div class="region-num">01</div>
+        <div class="region-name">Kulathupuzha</div>
+        <div class="region-count">Bala Sastha (Childhood)</div>
+      </div>
+      <div class="region-card" onclick="openModal(1)">
+        <div class="region-num">02</div>
+        <div class="region-name">Aryankavu</div>
+        <div class="region-count">Brahmachari (Youth)</div>
+      </div>
+      <div class="region-card" onclick="openModal(2)">
+        <div class="region-num">03</div>
+        <div class="region-name">Achankovil</div>
+        <div class="region-count">Grihastha (Household)</div>
+      </div>
+      <div class="region-card" onclick="openModal(3)">
+        <div class="region-num">04</div>
+        <div class="region-name">Sabarimala</div>
+        <div class="region-count">Yogic (Renunciation)</div>
+      </div>
+      <div class="region-card" onclick="openModal(4)">
+        <div class="region-num">05</div>
+        <div class="region-name">Erumeli</div>
+        <div class="region-count">Dharma Sastha (Valor)</div>
+      </div>
+      <div class="region-card" onclick="openModal(5)">
+        <div class="region-num">06</div>
+        <div class="region-name">Ponnambalamedu</div>
+        <div class="region-count">Eternal Light</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEMPLES GRID -->
+  <div id="temples">
+    <div class="sec-header">
+      <span class="sec-title">The Sacred Shrines</span>
+      <span class="sec-count" id="temple-count">6 temples</span>
+    </div>
+    <div class="temple-grid" id="temple-grid"></div>
+  </div>
+
+  <!-- VERSE BLOCK -->
+  <div class="verse-block" id="verse">
+    <div class="verse-left">
+      <div class="verse-tag">The Lullaby</div>
+      <div class="verse-alvar-name">Harivarasanam</div>
+      <div class="verse-source">Kumbakudi Kulathur Iyer<br>Sabarimala Ashtakam</div>
+    </div>
+    <div class="verse-content">
+      <div class="verse-tamil">
+        ஹரிவராஸனம் விஸ்வமோஹனம்<br>
+        ஹரிததீஸ்வரம் ஆராத்யபாதுகம்<br>
+        அரிவிமர்தனம் நித்யநர்த்தனம்<br>
+        ஹரிஹராத்மஜம் தேவமாஸ்ரயே.
+      </div>
+      <div class="verse-translation">
+        "The abode of Hari, the charmer of the world,<br>
+        Whose lotus feet are worshipped by the lord of horses.<br>
+        The destroyer of enemies, the eternal dancer,<br>
+        I take refuge in the son of Hari and Hara."
+      </div>
+    </div>
+  </div>
+
+  <!-- PILGRIMAGE TRACKER -->
+  <div id="pilgrimage">
+    <div class="sec-header">
+      <span class="sec-title">Your Pilgrimage</span>
+      <span class="sec-link">Manage visited temples →</span>
+    </div>
+    <div class="tracker-card">
+      <div class="tracker-info">
+        <div class="tracker-title">Temples visited</div>
+        <div class="tracker-sub">Track your journey across the Arupadai Veedu</div>
+        <div class="tracker-bar-bg">
+          <div class="tracker-bar-fill" id="tracker-fill"></div>
+        </div>
+        <div class="tracker-numbers">
+          <strong id="visited-count">0</strong> of 6 Shrines visited
+        </div>
+      </div>
+      <div class="tracker-action">
+        <div class="tracker-pct" id="tracker-pct">0%</div>
+        <div class="tracker-pct-lbl">completed</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-title">Global Hindu Temple Network</div>
+  <div class="footer-text">Part of Lavanya Deepak's personal website · GHTN project<br>A digital tribute to the sacred heritage of Sanatana Dharma</div>
+  <div class="footer-links">
+    <a href="../../index.php" class="footer-link">Home</a>
+    <a href="../divyadesam/index.html" class="footer-link">Divya Desam</a>
+    <a href="../padalpetrasthalam/index.html" class="footer-link">Siva Temples</a>
+    <a href="#" class="footer-link">Prayer Time</a>
+    <a href="#" class="footer-link">Contact</a>
+  </div>
+  <div style="margin-top:1.5rem;font-size:11px;color:rgba(255,255,255,0.15);font-weight:300;">
+    © 2026 Lavanya Deepak. All rights reserved.
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModalOnOverlay(event)">
+  <div class="modal" id="modal-content">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-num" id="modal-num"></div>
+    <div class="modal-name" id="modal-name"></div>
+    <div class="modal-loc" id="modal-loc"></div>
+    <p class="modal-body" id="modal-body"></p>
+    <div class="modal-tag">Divine Form</div>
+    <div class="modal-deity" id="modal-deity"></div>
+    <div class="modal-tag">Unique Attribute</div>
+    <div class="modal-alvar" id="modal-alvar"></div>
+  </div>
+</div>
+
+<script>
+const temples = [
+  { num:1, name:"Kulathupuzha", loc:"Kollam, Kerala", region:"kerala", glyph:"சு", deity:"Bala Sastha (Child)", alvar:"Birthplace/Infancy", desc:"Here the Lord is worshipped as a child. Devotees offer toys and sweets. It is situated on the banks of the Kulathupuzha river." },
+  { num:2, name:"Aryankavu", loc:"Kollam, Kerala", region:"kerala", glyph:"வா", deity:"Brahmachari / Youth", alvar:"Vivaha Posture", desc:"The Lord is seen here as a teenager. Unique rituals involve the Saurashtra community, representing the Lord's marriage to Pushkala." },
+  { num:3, name:"Achankovil", loc:"Pathanamthitta, Kerala", region:"forest", glyph:"மி", deity:"Grihastha (King)", alvar:"Healer of Poison", desc:"Lord Ayyappa is depicted as a householder here with his consorts Poorna and Pushkala. The temple is famous for its 'Manjal' (Turmeric) therapy." },
+  { num:4, name:"Sabarimala", loc:"Pathanamthitta, Kerala", region:"forest", glyph:"யே", deity:"Yogic / Ascetic", alvar:"Naishtika Brahmachari", desc:"The world-famous shrine where the Lord resides in eternal meditation. Accessed only by the 18 holy steps after 41 days of penance." },
+  { num:5, name:"Erumeli", loc:"Kottayam, Kerala", region:"kerala", glyph:"ச", deity:"Dharma Sastha (Hunter)", alvar:"Pettathullal Ritual", desc:"The gateway to Sabarimala. Here the Lord is a hunter who killed the demoness Mahishi. It signifies communal harmony with the Vavar Mosque." },
+  { num:6, name:"Ponnambalamedu", loc:"Forest Range, Kerala", region:"forest", glyph:"ர", deity:"Makarajyothi", alvar:"Eternal Light", desc:"The plateau where the divine light (Makarajyothi) appears on the day of Makarasankranti, signifying the Lord's presence." }
+];
+
+let activeFilter = 'all';
+let visitedSet = new Set(JSON.parse(localStorage.getItem('visited_ayyappa') || '[]'));
+
+function renderTemples(filter) {
+  const grid = document.getElementById('temple-grid');
+  const countEl = document.getElementById('temple-count');
+  const filtered = filter === 'all' ? temples : temples.filter(t => t.region === filter);
+  countEl.textContent = (filter === 'all' ? '6' : filtered.length) + ' temples';
+  grid.innerHTML = filtered.map((t,i) => `
+    <div class="temple-card" onclick="openModal(${t.num-1})" style="animation:fadeUp 0.4s ${i*0.03}s both ease">
+      <div class="temple-card-top">
+        <div class="temple-glyph">${t.glyph}</div>
+        <div class="temple-num">${String(t.num).padStart(3,'0')}</div>
+      </div>
+      <div class="temple-card-body">
+        <div class="temple-name">${t.name}</div>
+        <div class="temple-loc">${t.loc}</div>
+        <div class="temple-alvar">${t.alvar.split(',')[0].trim()}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterTemples(region, el) {
+  activeFilter = region;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  if (el) el.classList.add('active');
+  renderTemples(region);
+  document.getElementById('temples').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function openModal(idx) {
+  const t = temples[idx];
+  if (!t) return;
+  document.getElementById('modal-num').textContent = `Ayyappa Abode · 0${t.num} of 06`;
+  document.getElementById('modal-name').textContent = t.name;
+  document.getElementById('modal-loc').textContent = t.loc;
+  document.getElementById('modal-body').textContent = t.desc;
+  document.getElementById('modal-deity').textContent = t.deity;
+  document.getElementById('modal-alvar').textContent = t.alvar;
+  document.getElementById('modal-overlay').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('open');
+}
+
+function closeModalOnOverlay(e) {
+  if (e.target === document.getElementById('modal-overlay')) closeModal();
+}
+
+function updateTracker() {
+  const pct = Math.round((visitedSet.size / 6) * 100);
+  document.getElementById('tracker-fill').style.width = pct + '%';
+  document.getElementById('tracker-pct').textContent = pct + '%';
+  document.getElementById('visited-count').textContent = visitedSet.size;
+}
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+renderTemples('all');
+updateTracker();
+</script>
+</body>
+</html>
